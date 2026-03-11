@@ -249,9 +249,16 @@ Para começar: o que mais te atrai em (profissão ou tema escolhido pelo usuári
 
 
 
-<img width="1435" height="813" alt="Captura de tela 2026-02-25 095719" src="https://github.com/user-attachments/assets/a6a1bfd3-f552-4c64-853e-9e673fa46137" />
-<img width="1434" height="818" alt="Captura de tela 2026-02-25 095805" src="https://github.com/user-attachments/assets/f2fd32d9-4a2a-4656-83e5-35d33af60fc7" />
-<img width="1437" height="816" alt="Captura de tela 2026-02-25 110929" src="https://github.com/user-attachments/assets/a9cb395a-d7f5-4e57-8330-79d8714a130e" />
+<img width="1426" height="861" alt="Captura de tela 2026-03-10 193506 IA ENTREVISTADOR" src="https://github.com/user-attachments/assets/98436395-99e2-4cec-9ed0-c0562e7299fc" />
+<img width="1429" height="862" alt="Captura de tela 2026-03-10 193539 IA ENTREVISTADOR" src="https://github.com/user-attachments/assets/a708da7b-57db-4c02-ad0c-660ef7348ff2" />
+<img width="1427" height="858" alt="Captura de tela 2026-03-10 193615 IA ENTREVISTADOR" src="https://github.com/user-attachments/assets/84259d49-46af-410e-84b5-0f342f5be38b" />
+<img width="1424" height="854" alt="Captura de tela 2026-03-10 193651 IA ENTREVISTADOR" src="https://github.com/user-attachments/assets/2180ad2f-9b05-4fe0-926e-fbb1b44ec57f" />
+<img width="1426" height="855" alt="Captura de tela 2026-03-10 193730 IA ENTREVISTADOR" src="https://github.com/user-attachments/assets/7acbdbb0-a910-417c-a429-a6b9f05ae80a" />
+
+
+
+
+
 
 IA ENTREVISTADOR PROTOTIPADO NO LOVABLE:
 
